@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ansh Portfolio</title>
+    <style>
+        :root { --primary: #ff9f43; --sec: #54a0ff; }
+        body { font-family: sans-serif; background: #f4f7f6; margin: 0; padding: 0; text-align: center; }
+        
+        /* Navbar with Logo */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 10px 40px; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .logo-img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 2px solid var(--primary); }
+        
+        /* Hero Section */
+        .hero { padding: 50px 20px; }
+        .hero-img { width: 320px; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        
+        /* School Section */
+        .school-section { background: white; padding: 40px 20px; margin-top: 30px; }
+        .school-img { width: 90%; max-width: 800px; border-radius: 15px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="display:flex; align-items:center; gap:10px;">
+            <img src="1000447205.jpg" alt="Logo" class="logo-img">
+            <strong>Ansh.dev</strong>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <img src="IMG-20260128-WA0023.jpg" alt="Ansh" class="hero-img">
+        <h1>Hi, I'm Ansh 👋</h1>
+        <p>Student at Pride International School</p>
+    </section>
+
+    <section class="school-section">
+        <h2>My School</h2>
+        <img src="1000447204.jpg" alt="Pride International School" class="school-img">
+        <h3>Pride International School</h3>
+    </section>
+
+</body>
+</html>
